@@ -1,0 +1,1184 @@
+.body {
+  font-family: cursive;
+  margin: 0;
+}
+/* New section of Nevbar */
+.navbar {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: white;
+  flex-wrap: wrap;
+}
+.logoimg {
+  height: 50px;
+  width: 80px;
+}
+.logo {
+  height: 36px;
+  width: 93px;
+}
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+}
+.nav-menu li a {
+  text-decoration: none;
+  font-size: 20px;
+}
+.nav-menu li a:hover {
+  color: rgb(152, 151, 151); 
+}
+.nav-menu li {
+  margin: 10px 10px;
+  display: block;
+  padding: 10px 10px ;
+}
+.icon {
+  display: flex;
+  height: 30px;
+  gap: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+.cart-logo:hover{
+  transform: scale(1.3);
+}
+.contbn {
+  background-color: rgba(255, 166, 0, 0.966);
+  border-radius: 10px;
+  height: 40px;
+  width: 150px;
+  color: white;
+  font-size: 15px;
+  border: transparent;
+  cursor: pointer;
+}
+.contbn:hover {
+  background-color: rgba(245, 203, 126, 0.966);
+  transform: scale(0.9);
+}
+/* New section-Hero */
+.herobanner {
+  background: url(./img/background-img.png) no-repeat center center/cover;
+  padding: 60px 20px;
+}
+.banner-content {
+  display: inline-block;
+}
+.content {
+  font-family: cursive;
+  color: white;
+  font-size: 35px;
+}
+.content p {
+  font-size: 20px;
+}
+.vdo-part {
+  display: flex;
+  gap: 30px;
+  margin: 10px;
+}
+.btn-1 {
+  background-color: rgb(236, 20, 67);
+  border-radius: 10px;
+  padding: 20px;
+  color: white;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.btn-1:hover {
+  background-color: rgb(241, 115, 115);
+  transform: scale(1.2);
+}
+.vdoicon {
+  width: 60px;
+  transition: transform 0.3s ease;
+}
+.vdoicon:hover{
+  transform: scale(1.2);
+}
+/* New Section-about restro*/
+.about-restro {
+  display: flex;
+  justify-self: center;
+  margin: 50px;
+  gap: 150px;
+}
+.group-para span {
+  color: rgba(243, 39, 76, 1);
+  font-size: 20px;
+}
+.group-para p {
+  font-size: 45px;
+  font-weight: bold;
+}
+.group-para p:hover {
+  text-shadow: 2px 3px rgb(143, 141, 141);
+}
+.restro-director-intro-para {
+  font-size: 20px;
+  color: #918d8d;
+}
+.restro-direct-dp {
+  display: flex;
+  gap: 20px;
+  line-height: 10px;
+}
+.director-dp {
+  height: 80px;
+  transition: transform 0.6s ease-in;
+}
+.director-dp:hover{
+  transform: scale(0.9);
+}
+.restro-director-dp h1 {
+  font-weight: bold;
+  font-size: 30px;
+
+}
+/* New Section-Restro-Area*/
+.restro-area {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+.area {
+  position: relative;
+  width: 300px;
+  height: 400px;
+  border-radius: 24px;
+  border: 5px solid #000;
+  transition: transform 0.6s ease;
+}
+.area:hover {
+  transform: scale(0.9);
+}
+.area img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 6px solid #FFD700;
+  box-sizing: border-box;
+}
+.area-label {
+  position: absolute;
+  bottom: 0px;
+  width: 87%;
+  background-color: #FFD700;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+/* New Section manu-icons */
+.manu-icons {
+  font-family: cursive;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+  transition: transform 5s ease-in-out;
+}
+.manu-icons-dessert {
+  width: 210px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  background-color: rgba(243, 39, 76, 1);
+}
+.manu-icons-dessert:hover{
+  transform: scale(0.9);
+}
+.manu-icons-dessert img {
+  margin-top: 35px;
+}
+.steak-icon {
+  width: 190px;
+  border: 5px solid rgba(228, 228, 228, 1);
+  border-radius: 20px;
+  text-align: center;
+}
+.steak-icon:hover{
+  transform: scale(0.9);
+}
+.steak-icon img {
+  margin-top: 25px;
+}
+.manu-icons p {
+  font-size: 25px;
+  font-weight: bold;
+}
+/* New Section BBQ-manu */
+.bbq-manu {
+  margin-top: 50px;
+  display: flex;
+  justify-self: center;
+  background-color: rgb(239, 244, 248);
+  border-radius: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.bbq-manuimg {
+  margin-left: -200px;
+  transition:transform 2s;
+}
+.bbq-manuimg:hover{
+  transform: rotate(360deg);
+}
+.bbq {
+  padding: 50px;
+}
+.bbq h1 {
+  font-family: cursive;
+  font-size: 35px;
+}
+.bbq-item {
+  border-bottom: 2px dashed black;
+  width: 550px;
+}
+.bbq-item span {
+  color: rgba(243, 39, 76, 1);
+  font-size: 20px;
+  float: right;
+}
+/* New section Discover Manu*/
+.discover-manu {
+  font-family: cursive;
+  text-align: center;
+  font-size: 35px;
+  text-decoration: underline yellow;
+}
+.discover-item {
+  font-family: cursive;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  transition: transform 0.6s ease;
+}
+.discover-item-img {
+  position: relative;
+  max-width: 500px;
+}
+.discover-item-img:hover{
+  transform: scale(1.1);
+}
+.discover-item-img img {
+  width: 100%
+}
+.discover-item-text {
+  position: absolute;
+  top: 40px;
+  left: 30px;
+  color: white;
+  font-size: 22px;
+}
+.discover-item-img2 {
+  width: 100px;
+  background-color: #FFD700;
+  border-radius: 50%;
+  text-align: center;
+  color: black;
+  padding: 6px;
+}
+.discover-item-img2 span {
+  color: rgba(243, 39, 76, 1);
+  font-size: 20px;
+  font-weight: bold;
+}
+/* New Section Reservtion Form*/
+.reserve-section {
+  justify-self: center;
+  margin-top: 100px;
+}
+.reserve-container {
+  background-image: url('./img/pink-reserve-table-background.jpg');
+  background-size: cover;
+  border-radius: 30px;
+  padding: 50px;
+  display: flex;
+  gap: 100px;
+  color: #fff;
+}
+.reserve-text h2 {
+  font-size: 40px;
+  margin: 0;
+}
+.reserve-text h2 span {
+  text-decoration: underline 3px solid #FFD700;
+}
+.reserve-text p {
+  font-size: 17px;
+}
+.reserve-text:hover {
+  animation: zoomIn 0.8s ease-in-out;
+}
+@keyframes zoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.form-ditail {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.reserve-form input {
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+.submit-btn {
+  background-color: #FFD700;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  float: right;
+  transition: transform 0.3s ease;
+}
+.submit-btn:hover{
+  background-color:  #f4da48;
+  transform: scale(1.2);
+}
+/* New Section FEATURED DISHES*/
+.ft-dish {
+  background-color: whitesmoke;
+  padding: 40px 20px;
+}
+.ft-line {
+  font-family: cursive;
+  text-align: center;
+  font-size: 30px;
+  text-decoration: underline yellow;
+}
+.ft-dish-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-family: cursive;
+  flex-wrap: wrap;
+}
+.ft-dish-manu {
+  border: 3px solid rgba(255, 212, 13, 1);
+  border-radius: 15px;
+  padding: 15px;
+  background-color: white;
+  transition: transform 0.3s ease-in-out;
+}
+.ft-dish-manu:hover {
+  transform: scale(1.05);
+}
+.ft-salelogo {
+  float: left;
+  padding: 5px;
+}
+.ft-lock {
+  float: right;
+  padding: 5px;
+}
+.ft-sgn {
+  color: rgba(243, 39, 76, 1);
+}
+/* New Section Our customar Feedbacks*/
+.custum-feed {
+  font-family: cursive;
+  margin-top: 50px;
+}
+.reviews {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.custum-review h4 {
+  font-size: 20px;
+  color: rgba(243, 39, 76, 1);
+}
+.custum-review h1 {
+  font-size: 40px;
+}
+.hamint-review {
+  border: 3px solid rgba(255, 212, 13, 1);
+  border-radius: 15px;
+  font-size: 20px;
+  color: rgba(85, 85, 85, 1);
+  padding: 15px;
+}
+.hamint-review p,
+h5 {
+  padding-left: 30px;
+}
+.yellow-circle {
+  display: flex;
+  justify-content: space-between;
+}
+.yellow-circle h5 {
+  color: black;
+  font-size: 17px;
+}
+.review-dish{
+  transition: transform 2s ease;
+}
+.feed-dish1 {
+  margin-top: 230px;
+  margin-left: 50px;
+  height: 200px;
+  border-radius: 30px;
+}
+.feed-dish1:hover,
+.feed-dish2:hover ,
+.feed-dish3:hover  {
+  opacity: 0.5;
+  transform: scaleX(0.9);
+}
+.feed-dish2 {
+  margin-top: -350px;
+  margin-left: 200px;
+  height: 200px;
+}
+.feed-dish3 {
+  margin-top: -135px;
+  margin-left: 290px;
+  height: 200px;
+}
+/* New Section MEET OUR EXPERTS*/
+.our-experts{
+  margin-top: 50px;
+}
+.chef-wrapper {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.chef-card {
+  position: relative;
+  transition: transform 0.3s ease-in-out;
+}
+.chef-card:hover{
+  transform: scale(1.1);
+}
+.chef-circle {
+  position: absolute;
+  bottom: -60px;
+  left: 70px;
+  background-color: #fffcfc;
+  height: 250px;
+  width: 250px;
+  border: 3px solid rgba(228, 228, 228, 1);
+  border-radius: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+.chef-circle:hover{
+  transform: scale(0.9);
+}
+.dots {
+  cursor: pointer;
+}
+.about-chef h4 {
+  color: rgba(243, 39, 76, 1);
+  text-align: center;
+  padding-top: 20px;
+}
+/* New Section Best App For Foods Ordering*/
+.food-app {
+  background-image: url(./img/white-red-background.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: 200px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+.best-food-app {
+  max-width: 600px;
+}
+.app-managment h1 {
+  color: rgba(243, 39, 76, 1);
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+.app-managment h2 {
+  font-size: 28px;
+  color: #333;
+}
+.app-detail {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 18px;
+  line-height: 5px;
+  color: #333;
+}
+.app-detail {
+  transition: transform 0.3s;
+}
+.app-detail:hover{
+  transform: scale(0.9);
+}
+.pay-bn {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+.gpay-bn,
+.ipay-bn {
+  display: flex;
+  align-items: center;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  cursor: pointer;
+  gap: 15px;
+  transition: transform 0.1s ease-in-out;
+}
+.gpay-bn:hover,
+.ipay-bn:hover{
+  transform: scale(0.9);
+  background-color: #cfcccc;
+}
+.gpay-bn {
+  background-color: rgba(243, 39, 76, 1);
+}
+.ipay-bn {
+  background-color: black;
+}
+.gpay-bn span,
+.ipay-bn span {
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+}
+.phone-app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.delivery-guy img {
+  height: 500px;
+  max-width: 100%;
+}
+
+/* New Section Recent New*/
+.recent-new-area {
+  font-family: cursive;
+}
+.recent-new {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 90px;
+  justify-content: center;
+}
+.new-areaimg{
+  transition: transform 0.3s ease;  
+}
+.new-areaimg:hover{
+  transform: scale(0.9);
+}
+.recent-card {
+  display: flex;
+  gap: 25px;
+  background-color: #fff;
+  align-items: center;
+}
+.date span {
+  background-color: rgba(255, 212, 13, 1);
+  border-radius: 10px;
+  font-weight: bold;
+  padding: 8px;
+}
+.faceicon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/* New Section Follow on Insta*/
+.follow-on-insta {
+  position: relative;
+  margin-top: 100px;
+  height: 400px;
+  justify-content: center;
+  align-items: center;
+}
+.insta-post {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: url('./img/setof-img.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.2;
+  animation: ope 10s ease-out ;
+}
+@keyframes ope {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.7;
+  }
+}
+.insta-id {
+  position: relative;
+  text-align: center;
+  padding: 70px;
+}
+.insta-id h1 {
+  font-size: 50px;
+}
+.insta-id p {
+  font-size: 20px;
+}
+/* New section Footer*/
+.footer {
+  background-color: whitesmoke;
+  margin-top: 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 80px;
+  padding: 60px 40px;
+  font-family: cursive;
+}
+.pinkbox {
+  background-color: rgba(243, 39, 76, 1);
+  border-radius: 10px;
+  font-size: 17px;
+  padding: 30px 20px;
+  color: white;
+}
+.about-text,
+.menu-text,
+.menu-new {
+  text-decoration: underline 3px orange;
+}
+.foot-about,
+.foot-menu {
+  list-style: none;
+  padding: 0;
+  font-size: 18px;
+  line-height: 2;
+}
+.foot-about li,
+.foot-menu li {
+  transition: transform 0.3s ease;
+}
+.foot-about li:hover,
+.foot-menu li:hover {
+  color: rgba(243, 39, 76, 1);
+  transform: translateX(5px);
+}
+.foot-sletter p {
+  font-size: 17px;
+}
+.foot-email {
+  width: 100%;
+  height: 50px;
+  border: none;
+  border-radius: 5px;
+  padding:20px;
+  font-size: 16px;
+  margin-bottom: 10px;
+  transition: box-shadow 0.3s ease;
+}
+.foot-email:focus {
+  box-shadow: 0 0 8px rgba(243, 39, 76, 0.5); 
+  outline: none;
+}
+.foot-submit {
+  background-color: rgba(243, 39, 76, 1);
+  height: 40px;
+  width: 100px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+   transition: transform 0.3s ease;
+}
+.foot-submit:hover {
+  background-color: rgba(243, 39, 76, 0.8);
+  transform: scale(1.1);
+}
+
+
+/* /////////////////media queries//////////////////// */
+/* New section of Nevbar */
+@media (max-width: 850px) {
+  .navbar {
+    flex-direction: column;
+  }
+  .pizz-hut-logo {
+    display: flex;
+  }
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+  }
+  .nav-menu li {
+    margin: 2px 0;
+    padding: 5px;
+  }
+  .contbn {
+    width: 100px;
+    font-size: 12px;
+    height: 30px;
+  }
+}
+/* New section-Hero */
+@media (max-width: 900px) {
+  .content {
+    font-size: 20px;
+  }
+  .content p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 380px) {
+  .herobanner {
+    width: 90%;
+  }
+  .content {
+    font-size: 10px;
+  }
+  .content p {
+    font-size: 10px;
+  }
+  .btn-1 {
+    padding: 10px;
+  }
+  .vdoicon{
+    width: 50px;
+  }
+}
+/* New section about-restro */
+@media (max-width:845px) {
+  .about-restro {
+    flex-direction: column;
+    gap: 0px;
+  }
+  .group-para p {
+    font-size: 25px;
+    font-weight: bold;
+  }
+  .restro-direct-dp {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    line-height: 15px;
+  }
+  .restro-director-dp h1 {
+    font-size: 20px;
+  }
+}
+/* New Section-Section-Restro-Area */
+@media (max-width: 1190px) {
+  .restro-area {
+    justify-content: center;
+    gap: 10px;
+  }
+  .area {
+    width: 250px;
+    height: 350px;
+  }
+  .area-label {
+    font-size: 16px;
+    padding: 8px 16px;
+  }
+}
+@media (max-width: 840px) {
+  .restro-area {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+  }
+  .area {
+    width: 260px;
+    height: 350px;
+  }
+  .area-label {
+    width: 86%;
+  }
+}
+@media (max-width: 600px) {
+  .restro-area {
+    flex-direction: column;
+    align-items: center;
+  }
+  .area {
+    width: 60%;
+    height: 400px;
+  }
+  .area-label {
+    width: 89%;
+  }
+}
+@media (max-width: 400px) {
+  .area-label {
+    width: 83%;
+  }
+}
+/* New section manu-icons */
+@media (max-width: 1199px) and (min-width: 992px) {
+  .steak-icon,
+  .manu-icons-dessert {
+    width: 160px;
+  }
+  .steak-icon img,
+  .manu-icons-dessert img {
+    width: 50px;
+  }
+}
+@media (max-width: 991px) and (min-width: 768px) {
+  .steak-icon,
+  .manu-icons-dessert {
+    width: 140px;
+  }
+  .manu-icons p {
+    font-size: 20px;
+  }
+  .steak-icon img,
+  .manu-icons-dessert img {
+    width: 45px;
+  }
+}
+@media (max-width: 767px) and (min-width: 400px) {
+  .steak-icon,
+  .manu-icons-dessert {
+    width: 150px;
+  }
+  .manu-icons p {
+    font-size: 18px;
+  }
+  .steak-icon img,
+  .manu-icons-dessert img {
+    width: 40px;
+  }
+}
+@media (max-width: 401px) {
+  .manu-icons {
+    flex-direction: column;
+    justify-self: center;
+  }
+  .steak-icon,
+  .manu-icons-dessert {
+    width: 150px;
+  }
+  .manu-icons p {
+    font-size: 16px;
+  }
+  .steak-icon img,
+  .manu-icons-dessert img {
+    width: 35px;
+  }
+}
+/* New Section BBQ Manu */
+@media (max-width: 1450px) and (min-width: 1199px) {
+  .bbq {
+    padding: 30px;
+  }
+  .bbq-manuimg img {
+    width: 85%;
+  }
+  .bbq-item {
+    width: 400px;
+  }
+}
+@media (max-width: 1199px) and (min-width: 992px) {
+  .bbq {
+    padding: 25px;
+  }
+  .bbq-manuimg {
+    margin-left: -100px;
+  }
+  .bbq-manuimg img {
+    width: 85%;
+  }
+  .bbq-item {
+    width: 350px;
+  }
+  .bbq h1 {
+    font-size: 25px;
+  }
+  .bbq-item h2 {
+    font-size: 18px;
+  }
+  .bbq-item span {
+    font-size: 18px;
+  }
+}
+@media (max-width: 991px) and (min-width: 768px) {
+  .bbq-manu {
+    background-color: white;
+    justify-content: center;
+  }
+  .bbq-manuimg img {
+    width: 50%;
+    margin-left: 300px;
+  }
+  .bbq h1 {
+    font-size: 25px;
+  }
+  .bbq-item h2 {
+    font-size: 15px;
+  }
+  .bbq-item span {
+    font-size: 17px;
+  }
+}
+@media (max-width: 767px) {
+  .bbq-manu {
+    background-color: white;
+    justify-content: center;
+  }
+  .bbq-manuimg {
+    margin-left: 0;
+    margin-bottom: 20px;
+  }
+  .bbq-manuimg img {
+    width: 60%;
+    margin-left: 100px;
+  }
+  .bbq {
+    padding: 20px;
+  }
+  .bbq h1 {
+    font-size: 26px;
+  }
+  .bbq-item {
+    width: 440px;
+  }
+  .bbq-item h2 {
+    font-size: 14px;
+  }
+  .bbq-item span {
+    font-size: 16px;
+  }
+  .bbq-item p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 480px) {
+  .bbq-manuimg img {
+    margin-left: 80px;
+  }
+  .bbq-item {
+    width: 300px;
+  }
+}
+/* New Section Discover Manu */
+@media (max-width:1040px) {
+  .discover-manu {
+    font-size: 28px;
+  }
+  .discover-item-text {
+    font-size: 18px;
+    top: 30px;
+  }
+  .discover-item-img2 {
+    height: 90px;
+    width: 90px;
+  }
+}
+@media (max-width: 490px) {
+  .discover-manu {
+    font-size: 20px;
+  }
+  .discover-item {
+    gap: 30px;
+  }
+  .discover-item-text {
+    font-size: 16px;
+    top: 30px;
+  }
+  .discover-item-img2 {
+    height: 80px;
+    width: 80px;
+    font-size: 15px;
+  }
+  .discover-item-img2 span {
+    font-size: 16px;
+  }
+}
+@media (max-width: 420px) {
+  .discover-manu {
+    font-size: 15px;
+  }
+  .discover-item-text {
+    font-size: 12px;
+    top: 35px;
+  }
+}
+@media (max-width: 380px) {
+  .discover-item {
+    gap: 50px;
+  }
+  .discover-item-text {
+    font-size: 12px;
+    top: 15px;
+  }
+}
+/* New Section Reservtion Form*/
+@media (max-width: 992px) {
+  .reserve-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .submit-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .reserve-text h2 {
+    font-size: 26px;
+  }
+
+  .reserve-text p {
+    font-size: 15px;
+  }
+
+  .reserve-form input {
+    width: 100%;
+  }
+}
+/* New Section FEATURED DISHES */
+@media (max-width: 480px) {
+  .ft-dish {
+    background-color: white;
+  }
+  .ft-line {
+    font-size: 22px;
+  }
+  .ft-dishimg {
+    width: 100%;
+  }
+}
+/* New Section Our customar Feedbacks*/
+@media (max-width: 500px) {
+ .review-dish{
+  display: flex;
+  flex-direction: column;
+ }
+ .feed-dish2 {
+  margin-left: 100px;
+ }
+ .feed-dish3 {
+  display: none;
+ }
+}
+/* New Section MEET OUR EXPERTS */
+@media (max-width: 500px) {
+ .chef-wrapper {
+  gap: 100px;
+}
+ .chef-img{
+  width: 95%;
+}
+ .chef-circle{
+  height: 200px;
+  width: 200px;
+  left: 50px;
+ }
+ .about-chef h4 {
+  font-size: 12px;
+}
+.about-chef h1 {
+  font-size: 12px;
+}
+}
+/* New Section Best App For Foods Ordering*/
+@media (max-width: 992px) {
+  .delivery-guy img {
+    height: 400px;
+  }
+}
+@media (max-width: 600px) {
+  .app-managment h1 {
+    font-size: 26px;
+  }
+  .app-managment h2 {
+    font-size: 18px;
+  }
+  .app-detail {
+    font-size: 16px;
+    gap: 10px;
+  }
+  .delivery-guy img {
+    height: 300px;
+  }
+}
+/* New Section Recent New*/
+@media (max-width: 600px) {
+  .recent-new {
+  gap: 10px;
+}
+  .recent-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+  .faceicon {
+    justify-content: center;
+  }
+}
+/* New Section Follow on Insta*/
+@media (max-width: 600px) {
+  .insta-id h1 {
+    font-size: 32px;
+  }
+  .insta-id p {
+    font-size: 16px;
+  }
+}
+/* New Section Footer */
+@media (max-width: 992px) {
+  .about-text,
+  .menu-text,
+  .menu-new {
+    font-size: 20px;
+  }
+  .foot-email {
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0px;
+    background-color:white;
+  }
+  .foot-email {
+    border: 1px solid black;
+  }
+  .foot-submit {
+    width: 100%;
+  }
+  .foot-submit {
+    margin-top: 10px;
+  }
+}
